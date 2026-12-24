@@ -1,16 +1,30 @@
-# React + Vite
+# DriveLedger
+**A student FinTech prototype for vehicle emissions and financial scenario analysis**
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+DriveLedger is a team project from FAST-NUCES that explores how vehicle usage can be translated into estimated carbon emissions and potential cost differences. The goal is to make the relationship between mobility, environmental impact and financial decisions easier to understand.
 
-Currently, two official plugins are available:
+## Interactive demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+[Open DriveLedger](https://preeminent-crumble-e5213d.netlify.app/)
 
-## React Compiler
+The public demo includes a mileage-based simulator comparing petrol and electric vehicles. Changing annual mileage lets a reviewer explore the effect of assumptions on estimated CO₂ emissions and scenario-based costs.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## What the project demonstrates
 
-## Expanding the ESLint configuration
+- Translating vehicle and usage inputs into a financial and environmental comparison.
+- Presenting numerical outputs through an interactive web dashboard.
+- Exploring the intersection of sustainable finance, data analysis and product design.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Interpretation and limitations
+
+DriveLedger is an educational prototype, not a commercial tax or compliance service. All displayed user counts, impact totals and tax-saving figures are unverified demo figures, not evidence of measured adoption, realized savings or certified emissions reductions. Simulator outputs are estimates and depend on its model assumptions; they are not tax advice or independently validated compliance reports.
+
+## Team
+
+The prototype is a collaborative student project. Kamran Haider contributed to the project's strategy and vision as part of the founding team, alongside Muhammad Zikria and Hashir Ali. Individual technical contributions are not claimed here.
+
+## Repository status
+
+This repository contains the React/Vite project scaffold and supporting configuration. The full application source used for the hosted demo is not currently present in this repository, so a local build of the complete demo cannot be reproduced from this checkout alone.
+
+The [project portfolio profile](RESUME.md) provides the current context for Kamran's work.
