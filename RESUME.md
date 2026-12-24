@@ -13,7 +13,7 @@ BS Financial Technology student at FAST-NUCES, Islamabad.
 **DriveLedger** is a collaborative prototype exploring vehicle emissions and financial scenarios. Kamran's role in the team focused on strategy and vision. The demo is intended for educational exploration; its numbers are not verified commercial results.
 
 - [Project overview and limitations](README.md)
-- [Interactive demo](https://preeminent-crumble-e5213d.netlify.app/)
+- [Interactive demo](https://driveledger-kh.netlify.app/)
 
 ## Additional learning repositories
 
