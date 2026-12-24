@@ -5,9 +5,9 @@ DriveLedger is a team project from FAST-NUCES that explores how vehicle usage ca
 
 ## Interactive demo
 
-[Open DriveLedger](https://preeminent-crumble-e5213d.netlify.app/)
+[Open DriveLedger](https://driveledger-kh.netlify.app/) · [Direct production URL](https://preeminent-crumble-e5213d.netlify.app/)
 
-The public demo includes a mileage-based simulator comparing petrol and electric vehicles. Changing annual mileage lets a reviewer explore the effect of assumptions on estimated CO₂ emissions and scenario-based costs.
+The public demo includes a mileage-based simulator comparing petrol and electric vehicles. Changing annual mileage lets a reviewer explore the effect of assumptions on estimated CO₂ emissions and scenario-based costs. The guest dashboard supports vehicle scenarios, charts and downloadable PDF reports without creating an account.
 
 ## What the project demonstrates
 
@@ -17,7 +17,7 @@ The public demo includes a mileage-based simulator comparing petrol and electric
 
 ## Interpretation and limitations
 
-DriveLedger is an educational prototype, not a commercial tax or compliance service. All displayed user counts, impact totals and tax-saving figures are unverified demo figures, not evidence of measured adoption, realized savings or certified emissions reductions. Simulator outputs are estimates and depend on its model assumptions; they are not tax advice or independently validated compliance reports.
+DriveLedger is an educational prototype, not a commercial tax or compliance service. The current production demo no longer displays unverified adoption, impact or savings counters. The simulator uses illustrative emission factors (petrol: 0.192 kg/km; EV: 0.05 kg/km) and a hypothetical PKR 500 per tonne carbon price. At 15,000 km, modeled petrol and EV emissions are 2.88 and 0.75 tonnes, respectively, giving a hypothetical cost difference of PKR 1,065. Outputs are estimates, not tax advice or independently validated compliance reports.
 
 ## Team
 
@@ -25,6 +25,6 @@ The prototype is a collaborative student project. Kamran Haider contributed to t
 
 ## Repository status
 
-This repository contains the React/Vite project scaffold and supporting configuration. The full application source used for the hosted demo is not currently present in this repository, so a local build of the complete demo cannot be reproduced from this checkout alone.
+This repository contains the React/Vite project scaffold and supporting configuration. The full application source has been recovered from the original Netlify deployment and updated separately. It is not yet included in this public repository; a complete local build cannot be reproduced from this checkout alone. The active website was rebuilt and tested, and the earlier deployment remains available at its original permalink.
 
 The [project portfolio profile](RESUME.md) provides the current context for Kamran's work.
