@@ -23,8 +23,31 @@ DriveLedger is an educational prototype, not a commercial tax or compliance serv
 
 The prototype is a collaborative student project. Kamran Haider contributed to the project's strategy and vision as part of the founding team, alongside Muhammad Zikria and Hashir Ali. Individual technical contributions are not claimed here.
 
-## Repository status
+## Run locally
 
-This repository contains the React/Vite project scaffold and supporting configuration. The full application source has been recovered from the original Netlify deployment and updated separately. It is not yet included in this public repository; a complete local build cannot be reproduced from this checkout alone. The active website was rebuilt and tested, and the earlier deployment remains available at its original permalink.
+Use Node.js 24 with npm. From the repository root, install the locked dependencies and start the development server.
+
+```sh
+npm ci
+npm run dev
+```
+
+Open the local URL printed by Vite. At the default 15,000 km, the simulator should show a modeled annual cost difference of PKR 1,065. Choose **Explore demo** to try the guest dashboard. Refreshing the page clears the session.
+
+## Check and build
+
+After installing dependencies, run these commands in a second terminal or stop the development server first.
+
+```sh
+npm run lint
+npm run build
+npm run preview
+```
+
+Vite writes the static site to `dist/`. The preview command serves that build locally.
+
+## Source and project context
+
+This checkout includes the React application recovered from the original Netlify deployment and updated for the portfolio demo. The entry point is [src/main.jsx](src/main.jsx). The [carbon model](src/utils/carbonEngine.js) defines the vehicle data, emission factors and cost calculation.
 
 The [project portfolio profile](RESUME.md) provides the current context for Kamran's work.
